@@ -161,6 +161,8 @@ Always happy to talk SaaS, agritech, IoT or a good recipe. Email is the fastest 
   &nbsp;
   <a href="mailto:japsimrans13@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   &nbsp;
+  <a href="https://www.linkedin.com/in/japsimransingh13/"><img src="https://img.shields.io/badge/LinkedIn-japsimransingh13-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  &nbsp;
   <a href="https://buildmatesuite.com"><img src="https://img.shields.io/badge/Buildmate-buildmatesuite.com-0B3D2E?style=for-the-badge" alt="Buildmate" /></a>
 </p>
 
