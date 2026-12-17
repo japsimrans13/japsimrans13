@@ -27,7 +27,6 @@ I'm a software developer from **Amritsar, Punjab**, now in **Freising, Germany**
 
 ## 🌱 Right now
 
-- 🏗️ Growing **[Buildmate](https://buildmatesuite.com)**, my construction project management SaaS, with a paying customer in Australia
 - 🎓 First semester of **MSc Digital Farming** at Hochschule Weihenstephan-Triesdorf
 - 🍎 Prototyping agritech apps: an [orchard frost-protection & scout-robot dashboard](https://japsimran.com/#/orchard-app) and a [self-service apple kiosk](https://japsimran.com/#/apple-kiosk)
 - 🤖 Exploring machine learning for agriculture and tinkering with IoT on ESP32
