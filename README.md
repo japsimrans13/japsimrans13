@@ -106,50 +106,114 @@ off_screen:   [cooking & barbeque, badminton, swimming, growing herbs & veggies]
 best_friend:  Oreo 🐶
 ```
 
-## 🛠️ Tech stack
+> ## 💻 Tech Stack <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32" alt="" />
 
-<div align="center">
+<br>
 
-<table>
-<tr>
-<td align="center"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=ts,js,py,dart" alt="TypeScript, JavaScript, Python, Dart" /></td>
-</tr>
-<tr>
-<td align="center"><b>Backend & data</b></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs,express,django,mongodb,postgres,redis" alt="Node.js, Express, Django, MongoDB, PostgreSQL, Redis" /></td>
-</tr>
-<tr>
-<td align="center"><b>Web & mobile</b><br><sub>incl. React Native</sub></td>
-<td><img src="https://skillicons.dev/icons?i=react,vite,redux,tailwind,astro,flutter" alt="React, Vite, Redux, Tailwind CSS, Astro, Flutter" /></td>
-</tr>
-<tr>
-<td align="center"><b>Cloud & DevOps</b></td>
-<td><img src="https://skillicons.dev/icons?i=aws,docker,githubactions,vercel,firebase,linux,pnpm" alt="AWS, Docker, GitHub Actions, Vercel, Firebase, Linux, pnpm" /></td>
-</tr>
-<tr>
-<td align="center"><b>Monitoring & tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=prometheus,grafana,sentry,git,postman,vscode,arduino" alt="Prometheus, Grafana, Sentry, Git, Postman, VS Code, Arduino" /></td>
-</tr>
-<tr>
-<td align="center"><b>AI & integrations</b></td>
-<td>OpenAI · Ollama · Razorpay · QuickBooks · Xero · AWS S3 & SES · Google Sheets</td>
-</tr>
-</table>
+<p align="center">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" height="25" alt="TypeScript" />
+&nbsp;
+<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="25" alt="JavaScript" />
+&nbsp;
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="25" alt="Python" />
+&nbsp;
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" height="25" alt="Dart" />
+</p>
 
-</div>
+<p align="center">
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" height="25" alt="Node.js" />
+&nbsp;
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" height="25" alt="Express" />
+&nbsp;
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" height="25" alt="Django" />
+&nbsp;
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" height="25" alt="MongoDB" />
+&nbsp;
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" height="25" alt="PostgreSQL" />
+&nbsp;
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" height="25" alt="Redis" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="25" alt="React" />
+&nbsp;
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="25" alt="React Native" />
+&nbsp;
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" height="25" alt="Vite" />
+&nbsp;
+<img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" height="25" alt="Redux" />
+&nbsp;
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" height="25" alt="Tailwind CSS" />
+&nbsp;
+<img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" height="25" alt="Astro" />
+&nbsp;
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" height="25" alt="Flutter" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" height="25" alt="AWS" />
+&nbsp;
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="25" alt="Docker" />
+&nbsp;
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" height="25" alt="GitHub Actions" />
+&nbsp;
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" height="25" alt="Vercel" />
+&nbsp;
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" height="25" alt="Firebase" />
+&nbsp;
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="25" alt="Linux" />
+&nbsp;
+<img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white" height="25" alt="pnpm" />
+&nbsp;
+<img src="https://img.shields.io/badge/Nx-143055?style=for-the-badge&logo=nx&logoColor=white" height="25" alt="Nx" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" height="25" alt="Prometheus" />
+&nbsp;
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" height="25" alt="Grafana" />
+&nbsp;
+<img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" height="25" alt="Sentry" />
+&nbsp;
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="25" alt="Git" />
+&nbsp;
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" height="25" alt="Postman" />
+&nbsp;
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" height="25" alt="VS Code" />
+&nbsp;
+<img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" height="25" alt="Arduino" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" height="25" alt="OpenAI" />
+&nbsp;
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" height="25" alt="Ollama" />
+&nbsp;
+<img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" height="25" alt="Razorpay" />
+&nbsp;
+<img src="https://img.shields.io/badge/QuickBooks-2CA01C?style=for-the-badge&logo=quickbooks&logoColor=white" height="25" alt="QuickBooks" />
+&nbsp;
+<img src="https://img.shields.io/badge/Xero-13B5EA?style=for-the-badge&logo=xero&logoColor=white" height="25" alt="Xero" />
+</p>
+
+<br>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
-## 🐍 My contributions, eaten by a snake
+> ## 📊 GitHub Stats
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/japsimrans13/japsimrans13/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/japsimrans13/japsimrans13/output/github-snake.svg" />
-    <img alt="Snake animation eating my GitHub contribution graph" src="https://raw.githubusercontent.com/japsimrans13/japsimrans13/output/github-snake.svg" />
-  </picture>
+  <img src="https://streak-stats.demolab.com?user=japsimrans13&theme=dark&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&border_radius=10" alt="GitHub streak stats" />
 </p>
+
+<div align="center">
+  <h3><b>📍 Profile Visitor Count</b></h3>
+  <img src="https://komarev.com/ghpvc/?username=japsimrans13&label=Profile%20views&color=3FB950&style=flat-square" alt="Profile views" />
+</div>
+
+<br>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## 📬 Let's connect
 
@@ -166,10 +230,6 @@ Always happy to talk SaaS, agritech, IoT or a good recipe. Email is the fastest 
 </p>
 
 <!-- ===================== FOOTER ===================== -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=japsimrans13&label=Profile%20views&color=3FB950&style=flat-square" alt="Profile views" />
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D2E,100:3FB950&height=120&section=footer" width="100%" alt="" />
 </p>
